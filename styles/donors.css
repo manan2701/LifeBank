@@ -1,0 +1,98 @@
+.donors-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.donor-card {
+    background: var(--white);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.donor-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    background: var(--primary-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    color: var(--white);
+    font-size: 2rem;
+}
+
+.donor-card h3 {
+    text-align: center;
+    color: var(--gray-800);
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.donor-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.donor-info p {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--gray-600);
+    font-size: 0.875rem;
+}
+
+.donor-info i {
+    color: var(--primary-color);
+    width: 1rem;
+}
+
+.blood-type {
+    background: var(--primary-red);
+    color: var(--white) !important;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-weight: 500;
+    align-self: center;
+    margin-bottom: 0.5rem;
+}
+
+.blood-type i {
+    color: var(--white) !important;
+}
+
+.no-donors {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: var(--gray-500);
+}
+
+.no-donors i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--gray-400);
+}
+
+@media (max-width: 640px) {
+    .donors-container {
+        grid-template-columns: 1fr;
+        padding: 0.75rem;
+    }
+
+    .donor-card {
+        padding: 1rem;
+    }
+}
