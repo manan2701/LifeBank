@@ -74,6 +74,7 @@ include 'includes/header.php';
     <div class="page-header">
         <h1><i class="fas fa-user-shield"></i> Manage Donors</h1>
         <div class="search-box">
+            <label for="userSearch">Search Email:</label>
             <input type="text" id="donorSearch" placeholder="Search donors...">
         </div>
     </div>

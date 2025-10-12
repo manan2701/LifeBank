@@ -131,9 +131,6 @@ $scheduled_donations = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 <i class="fas fa-edit"></i> Update Profile
             </a>
             <?php if ($user['donor_id']): ?>
-            <a href="#donations" class="nav-item" data-section="donations">
-                <i class="fas fa-tint"></i> My Donations
-            </a>
             <a href="#scheduled" class="nav-item" data-section="scheduled">
                 <i class="fas fa-calendar-check"></i> Schedule Donation
             </a>
@@ -153,7 +150,6 @@ $scheduled_donations = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
         <!-- Donations History Section -->
         <?php if ($user['donor_id']): ?>
-            <?php include 'profile_sections/donations.php'; ?>
             <?php include 'profile_sections/schedule.php'; ?>
         <?php endif; ?>
 

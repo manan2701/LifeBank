@@ -57,7 +57,7 @@
 }
 
 .nav-links {
-    padding-top: 2vh;
+    padding-top: 12vh;
     list-style: none;
     margin: 0;
     flex: 1;
@@ -177,6 +177,36 @@
     box-shadow: 0 1px 3px rgba(0,0,0,0.1);
 }
 
+page-header .search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.page-header .search-box label {
+  font-size: 15px;
+  color: #555;
+  font-weight: 500;
+}
+
+.page-header .search-box input {
+  padding: 8px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 200px;
+}
+
+.page-header .search-box input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+.page-header .search-box input::placeholder {
+  color: #aaa;
+}
 .admin-table {
     width: 100%;
     padding: 1rem;
@@ -478,3 +508,61 @@
 .detail-item span {
     flex: 1;
 }
+
+.admin-footer {
+    background: var(--gray-100);
+    color: var(--gray-700);
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.95rem;
+    border-top: 1px solid var(--gray-200);
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 2rem;
+    transition: background 0.3s, color 0.3s;
+}
+
+.admin-footer p {
+    margin: 0;
+    letter-spacing: 0.3px;
+}
+
+/* Add subtle hover / dark mode effect */
+.admin-footer:hover {
+    background: var(--gray-200);
+}
+
+/* Optional fixed footer for dashboard layout */
+@media (min-height: 700px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+    main {
+        flex: 1;
+    }
+    .admin-footer {
+        margin-top: auto;
+    }
+}
+
+tbody input[type="number"] {
+  width: 80px;
+  padding: 6px 10px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f9fafb;
+}
+
+tbody input[type="number"]:focus {
+  border-color: #007bff;
+  background-color: #fff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+

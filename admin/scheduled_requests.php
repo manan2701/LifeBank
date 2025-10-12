@@ -24,6 +24,7 @@ include 'includes/header.php';
     <div class="page-header">
         <h1><i class="fas fa-calendar-check"></i> Scheduled Donation Requests</h1>
         <div class="search-box">
+            <label for="userSearch">Search Email:</label>
             <input type="text" id="scheduleSearch" placeholder="Search scheduled requests...">
         </div>
     </div>
